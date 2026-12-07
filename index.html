@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — 16 BIT POP</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1c2c; background: #fdf3e7; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1c2c; background: #fdf3e7; }
     h1, h2 { color: #4a2545; }
     .card { background: #ffffff; border: 2px solid #4a2545; border-radius: 12px; padding: 24px; }
     code { background: #f4e1ce; padding: 2px 6px; border-radius: 4px; }
@@ -14,26 +14,27 @@
 <body>
   <div class="card">
     <h1>Privacy Policy — 16 BIT POP</h1>
-    <p><strong>Effective Date:</strong> December 6, 2026<br />
+    <p><strong>Effective Date:</strong> December 8, 2026<br />
        <strong>Developer:</strong> Umut Digital<br />
        <strong>Contact:</strong> <a href="mailto:colabemail1@gmail.com">colabemail1@gmail.com</a></p>
     <h2>1. Overview</h2>
-    <p><strong>16 BIT POP – Fruit Puzzle Adventure</strong> is an offline-first 16-bit pixel-art Match-3 puzzle game. We respect your privacy and designed the game to operate without collecting, transmitting, or selling personal data.</p>
-    <h2>2. Data Collection &amp; Sharing</h2>
+    <p><strong>16 BIT POP – Fruit Puzzle Adventure</strong> (<code>com.umutdigital.sixteenbitpop</code>) is a free, ad-supported 16-bit pixel-art Match-3 puzzle game. There are no paid purchases, subscriptions, or user accounts.</p>
+    <h2>2. Google AdMob &amp; Third-Party Advertising</h2>
+    <p>To keep all 100 levels free, the game integrates the <strong>Google Mobile Ads SDK (AdMob)</strong> for optional rewarded video ads (+5 Extra Lives or +5 Extra Moves) and occasional interstitial ads between completed levels:</p>
     <ul>
-      <li><strong>No personal data collected:</strong> We do not collect names, email addresses, phone numbers, location data, contacts, or device identifiers.</li>
-      <li><strong>No analytics or crash SDKs:</strong> The app contains no third-party analytics, tracking, or telemetry SDKs.</li>
-      <li><strong>No advertisements:</strong> The app contains zero ads and no advertising SDKs.</li>
-      <li><strong>No account required:</strong> You can play all 100 levels offline without signing in.</li>
+      <li><strong>Child-Directed &amp; Families Configuration:</strong> The app configures AdMob with <code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code> and <code>MAX_AD_CONTENT_RATING_G</code> (General Audiences only).</li>
+      <li><strong>Advertising Identifier (AAID):</strong> The Android <code>com.google.android.gms.permission.AD_ID</code> permission is explicitly removed from the app manifest. The app does not access or transmit the Android Advertising ID.</li>
+      <li><strong>SDK Technical Data:</strong> When an internet connection is available and an ad is requested, Google AdMob may process limited technical/diagnostic information (such as IP address for coarse/non-precise region estimation, app version, device type, and ad interaction/crash diagnostics) strictly to deliver non-personalized, Families-compliant advertisements, prevent fraud, and measure ad performance in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+      <li><strong>Offline Play:</strong> The game remains playable offline; when offline, no ad requests are made.</li>
     </ul>
     <h2>3. Local Storage Only</h2>
-    <p>Game progress (unlocked levels, stars, high scores), lives, booster inventory, and audio/language preferences are stored strictly locally on your device using Android <code>SharedPreferences</code>. This data never leaves your device.</p>
-    <h2>4. Children's Privacy</h2>
-    <p>Because 16 BIT POP collects no personal information from anyone, including children under 13, it complies with applicable children's privacy laws (including COPPA and GDPR-K). No personal data is collected, stored on external servers, or shared with third parties.</p>
-    <h2>5. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:colabemail1@gmail.com">colabemail1@gmail.com</a>.</p>
+    <p>Your level progress, stars, high scores, lives, booster inventory, ad frequency counter, and audio/language settings are stored locally on your device using Android <code>SharedPreferences</code>. Umut Digital does not operate any backend server and does not collect or store your personal data.</p>
+    <h2>4. Children's Privacy (Ages 6+)</h2>
+    <p>16 BIT POP is designed for players aged 6 and above, teenagers, and adults. We do not collect personal information from children or any other users, do not include social/chat features, and serve only child-directed, G-rated, non-personalized advertisements via Google AdMob.</p>
+    <h2>5. Consent &amp; Privacy Choices</h2>
+    <p>Rewarded advertisements are strictly optional and user-initiated. Because the app serves child-directed, non-personalized ads without Advertising ID tracking, no behavioral profiling is performed.</p>
+    <h2>6. Changes &amp; Contact</h2>
+    <p>Updates to this Privacy Policy will be posted at this URL with an updated effective date. For privacy questions, contact <a href="mailto:colabemail1@gmail.com">colabemail1@gmail.com</a>.</p>
   </div>
 </body>
 </html>
